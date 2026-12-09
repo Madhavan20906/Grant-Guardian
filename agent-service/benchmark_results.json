@@ -1,0 +1,10 @@
+{
+  "references": 25,
+  "workers": 8,
+  "simulated_registry_latency_ms": 200.0,
+  "repeats": 5,
+  "sequential_median_s": 5.007,
+  "concurrent_median_s": 0.803,
+  "speedup": 6.24,
+  "ideal_speedup": 6.25
+}
